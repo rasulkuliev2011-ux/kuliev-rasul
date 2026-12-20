@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Конференция.Регистрация</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Конференции.РФ</a>
+      <nav class="nav">
+        <a href="index.html">Регистрация</a>
+        <a href="au.html">Вход</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Регистрация</h1>
+
+      <form id="register-form" class="form" novalidate>
+        <div class="field">
+          <label for="reg_login">Введите логин</label>
+          <input type="text" id="reg_login" data-testid="reg-login" placeholder="Ваш логин" minlength="6" required>
+          <small class="hint">Латиница и цифры, не менее 6 символов</small>
+          <small class="error" data-error-for="reg_login"></small>
+        </div>
+
+        <div class="field">
+          <label for="reg_password">Введите пароль</label>
+          <input type="password" id="reg_password" data-testid="reg-password" placeholder="Ваш пароль" minlength="8" required>
+          <small class="hint">Минимум 8 символов</small>
+          <small class="error" data-error-for="reg_password"></small>
+        </div>
+
+        <div class="field">
+          <label for="reg_fio">Введите ФИО</label>
+          <input type="text" id="reg_fio" data-testid="reg-fullname" placeholder="Ваше ФИО" required>
+          <small class="error" data-error-for="reg_fio"></small>
+        </div>
+
+        <div class="field">
+          <label for="reg_phone">Введите телефон</label>
+          <input type="tel" id="reg_phone" data-testid="reg-phone" placeholder="8(XXX)XXX-XX-XX" required>
+          <small class="hint">Формат: 8(XXX)XXX-XX-XX</small>
+          <small class="error" data-error-for="reg_phone"></small>
+        </div>
+
+        <div class="field">
+          <label for="reg_email">Введите почту</label>
+          <input type="email" id="reg_email" data-testid="reg-email" placeholder="Ваша эл.почта" required>
+          <small class="error" data-error-for="reg_email"></small>
+        </div>
+
+        <p class="message" id="register-message"></p>
+        <button type="submit" class="btn" data-testid="reg-submit">Создать пользователя</button>
+      </form>
+
+      <p class="link-line">Уже есть аккаунт? <a href="au.html">Войти</a></p>
+    </section>
+  </main>
+
+  <footer class="footer">© 2027 Конференции.РФ — Кулиев Расул</footer>
+  <script src="file.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Конференция.Авторизация</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Конференции.РФ</a>
+      <nav class="nav">
+        <a href="index.html">Регистрация</a>
+        <a href="au.html">Вход</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Авторизация</h1>
+
+      <form id="login-form" class="form" novalidate>
+        <div class="field">
+          <label for="login_login">Введите логин</label>
+          <input type="text" id="login_login" data-testid="login-login" placeholder="Ваш логин" required>
+          <small class="error" data-error-for="login_login"></small>
+        </div>
+
+        <div class="field">
+          <label for="login_password">Введите пароль</label>
+          <input type="password" id="login_password" data-testid="login-password" placeholder="Ваш пароль" required>
+          <small class="error" data-error-for="login_password"></small>
+        </div>
+
+        <p class="message" id="login-message"></p>
+        <button type="submit" class="btn" data-testid="login-submit">Войти</button>
+      </form>
+
+      <p class="link-line"><a href="index.html">Еще не зарегистрированы? Регистрация</a></p>
+    </section>
+  </main>
+
+  <footer class="footer">© 2027 Конференции.РФ — Кулиев Расул</footer>
+  <script src="file.js"></script>
+</body>
+</html>
